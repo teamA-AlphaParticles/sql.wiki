@@ -1,1 +1,1 @@
-![](https://trello-attachments.s3.amazonaws.com/5643d74596962e8aaa47ba7b/370x263/14b7c96dbd3625d7f2ceb4b7240e9b3e/Database_Design_KIM_App.png)
+![](https://trello-attachments.s3.amazonaws.com/566f96cd4cbaa19cef724397/403x233/497cc2e9d5a12a1fa6ccaa1b08f4deba/db_schema.png)
